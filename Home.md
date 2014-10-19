@@ -1,6 +1,6 @@
 libwtcdb is a library to access the Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db).
 
-Note that this project currently only focuses on the analysis of the format.
+**Note that this project currently only focuses on the analysis of the format.**
 
 Project information:
 * Status: experimental
